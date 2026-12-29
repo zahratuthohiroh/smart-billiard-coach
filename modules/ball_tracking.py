@@ -1,15 +1,19 @@
 
 import numpy as np
 from scipy.spatial.distance import cdist
+from collections import deque
 
 
 class CentroidTracker:
-    def __init__(self, max_disappeared=10, max_distance=80):
+    def __init__(self, max_disappeared=10, max_distance=80, history_length=300):
         self.next_object_id = 1
         self.objects = {}
         self.disappeared = {}
         self.max_disappeared = max_disappeared
         self.max_distance = max_distance
+        self.history_length = history_length
+        self.history = {}
+        self.identities = {}
 
     def register(self, centroid, class_id):
         self.objects[self.next_object_id] = {
@@ -17,6 +21,7 @@ class CentroidTracker:
             "class_id": class_id
         }
         self.disappeared[self.next_object_id] = 0
+        self.history[self.next_object_id] = deque([tuple(centroid)], maxlen=self.history_length)
         self.next_object_id += 1
 
     def deregister(self, object_id):
@@ -71,6 +76,9 @@ class CentroidTracker:
                 "class_id": input_classes[col]
             }
             self.disappeared[object_id] = 0
+            self.history.setdefault(object_id, deque(maxlen=self.history_length)).append(
+                tuple(input_centroids[col])
+            )
 
             used_rows.add(row)
             used_cols.add(col)

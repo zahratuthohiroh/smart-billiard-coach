@@ -5,6 +5,9 @@ pandas>=2.2
 matplotlib>=3.8
 ultralytics>=8.3
 Pillow>=10.0
+scipy>=1.11
 # Instal PyTorch sesuai versi CUDA/CPU dari situs resmi PyTorch.
-# Tambahkan transformers bila modul Depth Anything V2 mulai diintegrasikan.
-# transformers>=4.40
+transformers>=4.40
+huggingface-hub>=2.8
+safetensors>=0.6
+accelerate>=1.0

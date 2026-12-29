@@ -6,7 +6,9 @@ from ui.theme import CSS
 st.set_page_config(page_title="Smart Billiard Coach", layout="wide")
 st.markdown(CSS, unsafe_allow_html=True)
 for key, value in {"weights": "models/billiard_yolo11_seg.pt", "conf": 0.25,
-                   "depth_model": "depth-anything/Depth-Anything-V2-Small-hf"}.items():
+                   "depth_model": "depth-anything/Depth-Anything-V2-Small-hf",
+                   "depth_enabled": False, "depth_stride": 5,
+                   "depth_size": 384}.items():
     st.session_state.setdefault(key, value)
 
 PAGES = {"Dashboard": "dashboard", "Video Analysis": "video_library", "Ball Detection": "target",

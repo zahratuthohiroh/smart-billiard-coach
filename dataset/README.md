@@ -6,12 +6,12 @@
 - `images/test`: gambar pengujian.
 - `labels/train`, `labels/val`, `labels/test`: anotasi segmentasi format YOLO.
 
-## Kelas awal
-0: cue_ball
-1: object_ball
-2: pocket
-3: cushion
-4: table
+## Pemetaan kelas bobot
+
+Bobot `billiard_yolo11_seg.pt` menggunakan 17 kelas dari dataset eksternal:
+class 16 (`white-ball`) dipetakan sebagai cue ball; kelas 0-9 yang mengandung
+nama bola dipetakan sebagai object ball. Kelas meja dan cushion tidak dipakai
+sebagai identitas bola dan hanya dapat dipakai sebagai kandidat kalibrasi batas meja.
 
 Pastikan urutan class pada `data.yaml` sama dengan ID kelas pada file label.
 Pisahkan data berdasarkan video/sesi pengambilan, bukan membagi frame berdekatan

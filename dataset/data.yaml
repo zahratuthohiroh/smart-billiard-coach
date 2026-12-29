@@ -1,11 +1,24 @@
-path: ./dataset
-train: images/train
-val: images/val
-test: images/test
+path: ./dataset/billiard_external/Nine-balls-segmentation.v1i.yolov8
+train: train/images
+val: valid/images
+test: test/images
 
+nc: 17
 names:
-  0: cue_ball
-  1: object_ball
-  2: pocket
-  3: cushion
-  4: table
+  0: 1-yellow-ball
+  1: 2-blue-ball
+  2: 3-red-ball
+  3: 4-pink-ball
+  4: 4-purple-ball
+  5: 5-orange-ball
+  6: 6-green-ball
+  7: 7-brown-ball
+  8: 8-black-ball
+  9: 9-half-yellow-ball
+  10: table-bottom
+  11: table-left-bottom
+  12: table-left-top
+  13: table-right-bottom
+  14: table-right-top
+  15: table-top
+  16: white-ball

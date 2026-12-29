@@ -23,3 +23,15 @@ def calculate_incident_and_reflection(incoming_vector, outgoing_vector, normal_v
         "reflection_angle_deg": float(reflection),
         "absolute_difference_deg": float(abs(incident - reflection)),
     }
+
+
+def calculate_cushion_angles(incoming_vector, outgoing_vector, cushion_side):
+    normal = {
+        "left": (-1.0, 0.0),
+        "right": (1.0, 0.0),
+        "top": (0.0, -1.0),
+        "bottom": (0.0, 1.0),
+    }.get(str(cushion_side).lower())
+    if normal is None:
+        raise ValueError("cushion_side harus left, right, top, atau bottom.")
+    return calculate_incident_and_reflection(incoming_vector, outgoing_vector, normal)
