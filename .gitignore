@@ -1,0 +1,15 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+runs/
+output/
+dataset/raw_images/
+dataset/billiard_external/
+input/*.mp4
+models/*.pt
+.DS_Store
+
+*.pt
+
+*.pt
