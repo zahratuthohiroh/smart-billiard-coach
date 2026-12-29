@@ -1,0 +1,298 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cue_ball",
+      "points": [
+        [
+          505.669014084507,
+          702.2535211267606
+        ],
+        [
+          512.7112676056338,
+          710.7042253521126
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          547.843137254902,
+          951.372549019608
+        ],
+        [
+          556.4705882352941,
+          961.5686274509806
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          566.2745098039217,
+          965.0980392156864
+        ],
+        [
+          578.0392156862746,
+          974.9019607843138
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          581.5686274509804,
+          981.1764705882355
+        ],
+        [
+          592.5490196078432,
+          987.8431372549021
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          600.7843137254903,
+          994.5098039215688
+        ],
+        [
+          609.8039215686275,
+          1004.7058823529412
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          620.7843137254903,
+          1016.8627450980393
+        ],
+        [
+          631.7647058823529,
+          1029.4117647058824
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          583.921568627451,
+          1017.2549019607845
+        ],
+        [
+          575.2941176470589,
+          1003.5294117647061
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          547.0588235294118,
+          1014.9019607843138
+        ],
+        [
+          546.2745098039217,
+          998.0392156862747
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          512.9411764705883,
+          1015.686274509804
+        ],
+        [
+          500.3921568627452,
+          1005.0980392156864
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          475.686274509804,
+          1015.686274509804
+        ],
+        [
+          470.5882352941177,
+          998.8235294117649
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          494.11764705882354,
+          998.4313725490197
+        ],
+        [
+          490.5882352941177,
+          983.1372549019609
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          514.9019607843138,
+          980.7843137254903
+        ],
+        [
+          505.4901960784314,
+          969.0196078431374
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          529.8039215686275,
+          999.607843137255
+        ],
+        [
+          525.8823529411765,
+          984.7058823529413
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          565.8823529411765,
+          998.4313725490197
+        ],
+        [
+          556.4705882352941,
+          985.0980392156864
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          547.843137254902,
+          985.0980392156864
+        ],
+        [
+          540.3921568627452,
+          970.1960784313727
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "object_ball.",
+      "points": [
+        [
+          530.9803921568628,
+          967.8431372549021
+        ],
+        [
+          521.9607843137255,
+          955.2941176470589
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "fast_000000.jpg",
+  "imageData": null,
+  "imageHeight": 1920,
+  "imageWidth": 1080
+}

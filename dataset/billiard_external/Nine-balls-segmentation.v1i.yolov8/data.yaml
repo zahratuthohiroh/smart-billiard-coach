@@ -1,0 +1,8 @@
+path: D:/Kuliah Materi/Semester 5/Computer Vision/projek akhir/Smart_Billiard_Coach_redesign/Smart_Billiard_Coach/dataset/billiard_external/Nine-balls-segmentation.v1i.yolov8
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 17
+names: ['1-yellow-ball', '2-blue-ball', '3-red-ball', '4-pink-ball', '4-purple-ball', '5-orange-ball', '6-green-ball', '7-brown-ball', '8-black-ball', '9-half-yellow-ball', 'table-bottom', 'table-left-bottom', 'table-left-top', 'table-right-bottom', 'table-right-top', 'table-top', 'white-ball']
